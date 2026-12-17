@@ -7,7 +7,7 @@
 
 > 数据快照：2026-12-17 04:15 UTC，由 GitHub Actions 自动抓取更新。
 
-**当前收录 18 个站点**。按“注册奖励 + 邀请奖励 + 当日签到”的登记口径，美元计价站首日理论上限合计约 **$1472**；它不是无条件到账金额，也不代表可提现现金。
+**当前收录 19 个站点**。按“注册奖励 + 邀请奖励 + 当日签到”的登记口径，美元计价站首日理论上限合计约 **$1472**；它不是无条件到账金额，也不代表可提现现金。
 
 本项目面向正在寻找 Claude Code、Codex、Cursor、OpenAI 兼容接口或免费 API 体验额度的用户。站点每 6 小时自动探活，但“在线”只代表探测时入口或公开接口可访问，不保证注册、模型调用、余额发放和上游线路均正常。
 
@@ -42,6 +42,7 @@
 | [ChatAnywhere](https://chatanywhere.tech/) | 🟢 在线 | — | — | — | openai / anthropic | — |
 | [Long的AI](https://aaawinn.xyz/sign-up?aff=cspn) | 🟢 在线 | $5 | 注册赠送 $5 | ❌ | openai / anthropic | — |
 | [Conduit](https://t.me/conduitoff_bot?start=ref_6939669896) | 🟢 在线 | $500 | 注册赠送 $500 | — | openai / anthropic | — |
+| [MiniMax 直供推理中转（relay.xawd.my.id）](https://relay.xawd.my.id/) | ⚪ 未知 | — | — | — | anthropic / openai | — |
 
 
 ## 📚 站点速览
@@ -66,6 +67,7 @@
 | [ChatAnywhere](https://chatanywhere.tech/) | 公益 API 中转站 · GitHub 用户个人免费额度，兼容 OpenAI 与 Anthropic 协议 |
 | [Long的AI](https://aaawinn.xyz/sign-up?aff=cspn) | New API 中转站 · 白嫖分组免额度调主流模型，支持邀请与公共池 |
 | [Conduit](https://t.me/conduitoff_bot?start=ref_6939669896) | 多模型 AI API 网关 · OpenAI / Anthropic 兼容，公开目录列出 59 个模型 |
+| [MiniMax 直供推理中转（relay.xawd.my.id）](https://relay.xawd.my.id/) | 自营 300+ MiniMax Code 账号池直连官方通道 · 按 token 预付（付费站，无免费额度） |
 
 ## 📖 各站政策详解
 
@@ -936,6 +938,56 @@ Conduit 是多模型 AI API 网关 · OpenAI / Anthropic 兼容，公开目录�
 **官方社区与联系**
 
 - Telegram Bot: https://t.me/conduitoff_bot
+
+---
+
+### 19. MiniMax 直供推理中转（relay.xawd.my.id）
+
+> 自营 300+ MiniMax Code 账号池直连官方通道 · 按 token 预付（付费站，无免费额度）
+
+**白嫖式摘要**
+
+MiniMax 直供推理中转（relay.xawd.my.id） 是自营 300+ MiniMax Code 账号池直连官方通道 · 按 token 预付（付费站，无免费额度）。供给侧自营 300+ MiniMax Code 账号池，直连官方接口通道（agent.minimax.io mavis transport），不经过第三方中转；单号额度耗尽自动换号、429 冷却重试；6 个 MiniMax 文本推理模型：MiniMax-M2.7 / M2.5 / M2.7-highspeed / M2.5-highspeed / M3 / M3.1-Flash，实测 200、SSE 流式正常、usage 齐全（input / output / cache_read / thinking_tokens）。接入方面提供 anthropic / openai 协议入口，具体 Base URL 和模型以登录后的控制台为准。先说清楚一个容易踩的坑：付费站，无注册赠送额度、无每日签到：按 token 预付（QRIS / 银行转账），确认到账即发正式 key；套餐 batch-24h 50M token $20 · monthly-100M $60 · monthly-500M $250（monthly-500M 档 SLA 99.5%）。
+
+**服务与特点**
+
+- 供给侧自营 300+ MiniMax Code 账号池，直连官方接口通道（agent.minimax.io mavis transport），不经过第三方中转；单号额度耗尽自动换号、429 冷却重试
+- 6 个 MiniMax 文本推理模型：MiniMax-M2.7 / M2.5 / M2.7-highspeed / M2.5-highspeed / M3 / M3.1-Flash，实测 200、SSE 流式正常、usage 齐全（input / output / cache_read / thinking_tokens）
+- 协议双兼容：OpenAI（/v1/chat/completions、/v1/models）与 Anthropic（/v1/messages），可直接作为 new-api / one-api / sub2api 的自定义渠道接入
+- 输出单价约为官方 list 的 0.30x–0.45x（官方价 2026-12-17 核对 platform.minimax.io/docs/guides/pricing），机器可读价目见 /pricing.json；每买家独立 key + 独立账号切片，SQLite 计量可按 key 查 token 消耗
+
+**注册与领取政策**
+
+- 注册方式：Telegram 私聊 / 邮箱 / WhatsApp
+- 通过本页留下的联系方式说明目标模型与月用量规模，报价确认后预付（QRIS / 银行转账）
+- 确认到账后发放正式 key（每买家独立 key + 独立账号切片），可先在文档页取试用 key 自行验证
+
+**免费额度与续领政策**
+
+- 仓库尚未确认可公开量化的固定免费额度，注册后请以站内余额、套餐与活动页面为准。
+
+仓库未登记稳定的续领方式；不要把一次性活动额度理解为永久免费。
+
+**接口、模型与接入政策**
+
+- **anthropic**：`https://relay.xawd.my.id`
+- **openai**：`https://relay.xawd.my.id/v1`
+
+**限制与风险提示**
+
+- 付费站，无注册赠送额度、无每日签到：按 token 预付（QRIS / 银行转账），确认到账即发正式 key；套餐 batch-24h 50M token $20 · monthly-100M $60 · monthly-500M $250（monthly-500M 档 SLA 99.5%）
+- 仅覆盖 MiniMax 文本推理模型，不含 TTS / 视频 / 图像；官方定价以 platform.minimax.io 实时价目为准，价格与活动随时变动
+- 运营方自述：本条由供给方自行提交登记，价格、模型清单与可用率数据均来自我方自测与官方公开价目页，非本目录实测
+
+**入口**：[注册入口](https://relay.xawd.my.id/) · [站点首页](https://relay.xawd.my.id) · [文档](https://relay.xawd.my.id/BUYER_API.md)
+
+
+**官方社区与联系**
+
+- Telegram: https://t.me/gienetic
+- 邮箱: sales@inbox.xawd.my.id
+- WhatsApp: https://wa.me/6289505472234
+- 在线试用与落地页: https://relay.xawd.my.id
 
 ## 🏢 官方免费 API（公益站之外的保底方案）
 
