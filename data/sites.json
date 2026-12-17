@@ -953,6 +953,57 @@
       "community": [
         "Telegram Bot: https://t.me/conduitoff_bot"
       ]
+    },
+    {
+      "id": "minimax-relay-xawd",
+      "name": "MiniMax 直供推理中转（relay.xawd.my.id）",
+      "subtitle": "自营 300+ MiniMax Code 账号池直连官方通道 · 按 token 预付（付费站，无免费额度）",
+      "signupUrl": "https://relay.xawd.my.id/",
+      "homeUrl": "https://relay.xawd.my.id",
+      "docsUrl": "https://relay.xawd.my.id/BUYER_API.md",
+      "statusApi": "https://relay.xawd.my.id/healthz",
+      "pricingApi": "https://relay.xawd.my.id/pricing.json",
+      "endpoints": {
+        "anthropic": "https://relay.xawd.my.id",
+        "openai": "https://relay.xawd.my.id/v1"
+      },
+      "tags": [
+        "MiniMax",
+        "按量计费",
+        "OpenAI 兼容",
+        "Anthropic 兼容",
+        "付费站",
+        "无免费额度",
+        "自营账号池"
+      ],
+      "highlights": [
+        "供给侧自营 300+ MiniMax Code 账号池，直连官方接口通道（agent.minimax.io mavis transport），不经过第三方中转；单号额度耗尽自动换号、429 冷却重试",
+        "6 个 MiniMax 文本推理模型：MiniMax-M2.7 / M2.5 / M2.7-highspeed / M2.5-highspeed / M3 / M3.1-Flash，实测 200、SSE 流式正常、usage 齐全（input / output / cache_read / thinking_tokens）",
+        "协议双兼容：OpenAI（/v1/chat/completions、/v1/models）与 Anthropic（/v1/messages），可直接作为 new-api / one-api / sub2api 的自定义渠道接入",
+        "输出单价约为官方 list 的 0.30x–0.45x（官方价 2026-12-17 核对 platform.minimax.io/docs/guides/pricing），机器可读价目见 /pricing.json；每买家独立 key + 独立账号切片，SQLite 计量可按 key 查 token 消耗"
+      ],
+      "caveats": [
+        "付费站，无注册赠送额度、无每日签到：按 token 预付（QRIS / 银行转账），确认到账即发正式 key；套餐 batch-24h 50M token $20 · monthly-100M $60 · monthly-500M $250（monthly-500M 档 SLA 99.5%）",
+        "仅覆盖 MiniMax 文本推理模型，不含 TTS / 视频 / 图像；官方定价以 platform.minimax.io 实时价目为准，价格与活动随时变动",
+        "运营方自述：本条由供给方自行提交登记，价格、模型清单与可用率数据均来自我方自测与官方公开价目页，非本目录实测"
+      ],
+      "community": [
+        "Telegram: https://t.me/gienetic",
+        "邮箱: sales@inbox.xawd.my.id",
+        "WhatsApp: https://wa.me/6289505472234",
+        "在线试用与落地页: https://relay.xawd.my.id"
+      ],
+      "register": {
+        "methods": [
+          "Telegram 私聊",
+          "邮箱",
+          "WhatsApp"
+        ],
+        "requirements": [
+          "通过本页留下的联系方式说明目标模型与月用量规模，报价确认后预付（QRIS / 银行转账）",
+          "确认到账后发放正式 key（每买家独立 key + 独立账号切片），可先在文档页取试用 key 自行验证"
+        ]
+      }
     }
   ]
 }
