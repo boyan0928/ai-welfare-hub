@@ -953,6 +953,45 @@
       "community": [
         "Telegram Bot: https://t.me/conduitoff_bot"
       ]
+    },
+    {
+      "id": "yisamaapi",
+      "name": "YisamaAPI",
+      "subtitle": "多模型商业中转站，注册赠 1 美元站内额度，支持每日签到",
+      "recommended": false,
+      "credits": {
+        "signup": 1,
+        "approx": false
+      },
+      "signupUrl": "https://api.yisama.asia/register",
+      "homeUrl": "https://api.yisama.asia/",
+      "docsUrl": "https://ocnakk5bgrbz.feishu.cn/wiki/HZE0wQ5pBiJunZk9HKqcliTOnj2",
+      "statusApi": "https://api.yisama.asia/api/status",
+      "pricingApi": "https://api.yisama.asia/api/pricing",
+      "mirrors": [],
+      "tags": [
+        "免费额度",
+        "每日签到",
+        "商业中转"
+      ],
+      "highlights": [
+        "注册一次性赠送 1 美元站内额度，永久有效，用完为止",
+        "每日共享分组提供全站共用的免费额度"
+      ],
+      "endpoints": {
+        "openai": "https://api.yisama.asia/v1"
+      },
+      "register": {
+        "methods": [
+          "QQ"
+        ],
+        "requirements": [
+          "以注册页当前开放的方式为准"
+        ]
+      },
+      "caveats": [
+        "运营方自荐。每日共享额度先到先得，当日用完即止，不是个人固定配额。其他分组按模型和分组计费。"
+      ]
     }
   ]
 }
