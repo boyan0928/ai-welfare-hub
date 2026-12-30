@@ -953,6 +953,50 @@
       "community": [
         "Telegram Bot: https://t.me/conduitoff_bot"
       ]
+    },
+    {
+      "id": "iagent",
+      "name": "iAgent",
+      "subtitle": "登录后进群可领 3 元额度的按量计费中转站",
+      "recommended": false,
+      "credits": {},
+      "signupUrl": "https://ai.iagent.dev/register",
+      "homeUrl": "https://ai.iagent.dev/",
+      "docsUrl": "https://ai.iagent.dev/docs/keys",
+      "tags": [
+        "进群领额度",
+        "付费中转",
+        "Codex",
+        "Claude Code"
+      ],
+      "highlights": [
+        "进群可领 3 元额度，登录后在站内查看进群入口",
+        "可通过 CC Switch 配置 Codex 和 Claude Code"
+      ],
+      "endpoints": {
+        "anthropic": "https://ai.iagent.dev",
+        "openai": "https://ai.iagent.dev/v1"
+      },
+      "register": {
+        "methods": [
+          "邮箱注册"
+        ],
+        "requirements": [
+          "需进群后领取，注册不会自动发放这笔额度"
+        ]
+      },
+      "modelsNote": "支持 GPT 和 Claude 系列，按模型、分组及用量计费。",
+      "setup": {
+        "client": "Codex / Claude Code",
+        "steps": [
+          "登录后选择分组并创建 API 令牌",
+          "按对应客户端的接入指南配置令牌与接口地址",
+          "发出首个请求后在用量记录中核对扣费"
+        ]
+      },
+      "caveats": [
+        "运营方提供的进群领取活动，不承诺每日签到或长期免费模型。"
+      ]
     }
   ]
 }
